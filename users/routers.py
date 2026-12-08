@@ -37,7 +37,7 @@ async def get_all_users(
     if user_id:
         stmt = stmt.where(User.id == user_id)
     if first_name:
-        stmt = stmt.where(User.first_name == first_name)
+        stmt = stmt.where(User.first_name == first_name) 
     if last_name:
         stmt = stmt.where(User.last_name == last_name)
     if email:
